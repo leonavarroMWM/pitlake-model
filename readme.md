@@ -37,7 +37,7 @@ Where $\Delta t$ is the timestep (days in the specific month), and $k_n$ represe
   $$Q_{gw,out} = K_{bulk} \cdot A_t \cdot (L_t - H_{gw})$$
 * **Pumping:** Fixed user-defined extraction rate ($Q_{pump}$).
 
-*Note: K<sub>bulk</sub> represents the Bulk Pit Leakance (or specific conductance) and is dimensioned in day<sup>-1</sup>.*
+*Note: K<sub>bulk</sub> represents the Bulk Pit Hydraulic Conducvity*
 
 ---
 
